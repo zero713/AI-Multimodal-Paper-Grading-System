@@ -1,0 +1,11 @@
+[project]
+name = "ai-multimodal-paper-grading-system"
+version = "0.1.0"
+description = "Multimodal paper grading system with explainable scoring"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+

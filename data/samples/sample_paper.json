@@ -1,0 +1,26 @@
+{
+  "paper_id": "P0001",
+  "student_id": "S0001",
+  "subject": "综合",
+  "questions": [
+    {
+      "id": "Q1",
+      "type": "选择题",
+      "student_answer": "C",
+      "max_score": 2
+    },
+    {
+      "id": "Q2",
+      "type": "填空题",
+      "student_answer": "大海",
+      "max_score": 2
+    },
+    {
+      "id": "Q3",
+      "type": "数学解答题",
+      "student_answer": "2x=6，所以x=3",
+      "image_path": "data/input/sample_q3_answer.jpg",
+      "max_score": 6
+    }
+  ]
+}

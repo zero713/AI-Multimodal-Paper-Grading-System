@@ -1,0 +1,74 @@
+{
+  "paper_id": "P0001",
+  "questions": [
+    {
+      "question_id": "Q1",
+      "subject": "数学",
+      "grade": "五年级",
+      "question_type": "选择题",
+      "question_text": "2x + 3 = 9，x 等于多少？",
+      "max_score": 2,
+      "standard_answer": "C",
+      "rubric": {
+        "scoring_points": [
+          {"id": "P1", "description": "选择 x=3", "score": 2}
+        ]
+      },
+      "knowledge_points": ["方程", "等式性质"],
+      "ability_tags": ["运算能力"]
+    },
+    {
+      "question_id": "Q2",
+      "subject": "语文",
+      "grade": "五年级",
+      "question_type": "填空题",
+      "question_text": "《小溪流的歌》中，小溪流最后流向了____。",
+      "max_score": 2,
+      "standard_answer": ["大海"],
+      "rubric": {
+        "scoring_points": [
+          {"id": "P1", "description": "填写“大海”或同义表达", "score": 2}
+        ]
+      },
+      "knowledge_points": ["信息提取"],
+      "ability_tags": ["阅读理解"]
+    },
+    {
+      "question_id": "Q3",
+      "subject": "数学",
+      "grade": "五年级",
+      "question_type": "数学解答题",
+      "question_text": "解方程：2x + 3 = 9。",
+      "max_score": 6,
+      "standard_answer": "x = 3",
+      "rubric": {
+        "max_score": 6,
+        "scoring_points": [
+          {
+            "id": "P1",
+            "description": "等式两边同时减3，得到2x=6",
+            "score": 2,
+            "acceptable_expressions": ["2x=6", "2x + 3 - 3 = 9 - 3"]
+          },
+          {
+            "id": "P2",
+            "description": "等式两边同时除以2，得到x=3",
+            "score": 2,
+            "acceptable_expressions": ["x=3"]
+          },
+          {
+            "id": "P3",
+            "description": "过程书写完整、逻辑清楚",
+            "score": 2
+          }
+        ],
+        "deduction_rules": [
+          {"condition": "只有答案无过程", "max_score": 2},
+          {"condition": "最终答案错误但步骤部分正确", "max_score": 4}
+        ]
+      },
+      "knowledge_points": ["方程", "等式性质"],
+      "ability_tags": ["运算能力", "推理能力"]
+    }
+  ]
+}
